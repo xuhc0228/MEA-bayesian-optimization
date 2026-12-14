@@ -1,0 +1,7 @@
+run_id,membrane,temperature_C,KOH_M,current_density_mA_cm2,cell_area_cm2,source_sheet,condition_note
+STAB-ZIRFON-RT,Zirfon 500+,23,1,200,5,Fig. 3c,"Fig. 3c caption: 200 mA/cm2, 1 M KOH, room temperature (taken as 23 C), 5 cm2."
+STAB-ZIRFON-60C,Zirfon 500+,60,1,200,5,Fig. 4b,"Fig. 4b caption: 60 C, 200 mA/cm2; KOH not stated, assumed 1 M like Fig. 4a."
+STAB-PIPERION-RT,PiperION,23,1,200,5,Fig. S22,Supp. Fig. 22: PiperION 5 cm2 comparison to Zirfon; conditions assumed identical to Fig. 3c.
+STAB-PIPERION-60C,PiperION,60,1,200,5,Fig. S29,Supp. Fig. 29: PiperION at 60 C under conditions identical to the Zirfon 60 C test.
+STAB-ZIRFON-80C,Zirfon 500+,80,1,200,5,Fig. S32 panel a,"Supp. Fig. 32: 80 C; panel a assumed Zirfon 500+ (caption order), KOH assumed 1 M."
+STAB-PIPERION-80C,PiperION,80,1,200,5,Fig. S32 panel b,"Supp. Fig. 32: 80 C; panel b assumed PiperION (caption order), KOH assumed 1 M."
