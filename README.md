@@ -6,10 +6,10 @@ A two-stage Python tool that helps choose the next experiment for CO-to-acetate 
 
 | Stage | Notebook | Open in Colab |
 |---|---|---|
-| 1. Selectivity score by active preference learning | `stage1_preference_learning/Electrochemical_Preference_Learning.ipynb` | [Open](https://colab.research.google.com/github/YOUR-USERNAME/electrolysis-bayesian-optimization/blob/main/stage1_preference_learning/Electrochemical_Preference_Learning.ipynb) |
-| 2. Condition optimization (Bayesian optimization) | `stage2_condition_bo/Stage2_Condition_BO.ipynb` | [Open](https://colab.research.google.com/github/YOUR-USERNAME/electrolysis-bayesian-optimization/blob/main/stage2_condition_bo/Stage2_Condition_BO.ipynb) |
+| 1. Selectivity score by active preference learning | `stage1_preference_learning/Electrochemical_Preference_Learning.ipynb` | [Open](https://colab.research.google.com/github/xuhc0228/electrolysis-bayesian-optimization/blob/main/stage1_preference_learning/Electrochemical_Preference_Learning.ipynb) |
+| 2. Condition optimization (Bayesian optimization) | `stage2_condition_bo/Stage2_Condition_BO.ipynb` | [Open](https://colab.research.google.com/github/xuhc0228/electrolysis-bayesian-optimization/blob/main/stage2_condition_bo/Stage2_Condition_BO.ipynb) |
 
-> Replace `YOUR-USERNAME` with your GitHub username after uploading.
+
 
 ## The problem
 
